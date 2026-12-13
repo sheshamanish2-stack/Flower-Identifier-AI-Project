@@ -1,0 +1,6 @@
+flower_photos/
+*.tgz
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
